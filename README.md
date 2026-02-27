@@ -1,0 +1,2 @@
+# proj_409-eventconnect---social-event-discovery-platform
+A comprehensive mobile application for iOS and Android that enables users to discover upcoming events through an Instagram-like feed interface. The platform allows users to save events to their calendars, express interest, and view attendance metrics. It includes community features for interest-based groups, user chat functionality, and an administ
